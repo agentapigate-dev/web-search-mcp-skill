@@ -84,3 +84,5 @@ Empty result sets, HTTP 4xx/5xx upstream errors, and `sandbox: true` calls alway
 ## License
 
 MIT © `agentapigate-dev`
+
+![listed on skills.pub](https://skills.pub/api/claim/badge?repo=agentapigate-dev%2Fweb-search-mcp-skill)
